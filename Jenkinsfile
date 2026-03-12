@@ -7,7 +7,7 @@ pipeline {
 
     environment {
         // Double check this path matches where your Tomcat is installed!
-        DEPLOY_PATH = 'D:\\tomcat10\\webapps'
+        DEPLOY_PATH = 'C:\\apache-tomcat-10.1.52\\webapps'
         APP_NAME = 'ci-cd-test-demo'
         WAR_FILE = 'ci-cd-test-demo.war'
     }
